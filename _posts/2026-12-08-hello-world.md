@@ -11,4 +11,4 @@ Hi guys! I'm gonna instead move to a Github Page.
 
 **This text is in bold.**
 
-$\frac11 + \frac12 + \frac13 + \cdots + \frac1{n} = O(n \log n)$
+$\frac{n}1 + \frac{n}2 + \frac{n}3 + \cdots + \frac{n}{n} = O(n \log n)$
