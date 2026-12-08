@@ -21,3 +21,26 @@
     });">
   </script>
 </head>
+<body>
+  <svg style="position:absolute;width:0;height:0" aria-hidden="true">
+    <defs>
+      <filter id="baba-wobble-1"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="1" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
+      <filter id="baba-wobble-2"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
+      <filter id="baba-wobble-3"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
+    </defs>
+  </svg>
+
+  <header>
+    <nav class="baba-row">
+      <a href="{{ '/' | relative_url }}" class="baba-block noun">BRAIN</a>
+      <span class="baba-block operator">IS</span>
+      <a href="{{ '/' | relative_url }}" class="baba-block prop-green">DUMP</a>
+      <a href="{{ '/about' | relative_url }}" class="baba-block prop-yellow">ME</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
