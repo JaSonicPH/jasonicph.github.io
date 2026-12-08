@@ -2,3 +2,10 @@ title: "jared is blogging"
 description: "random ideas"
 url: "https://jasonicph.github.io"
 permalink: /:year/:month/:day/:title/
+show_drafts: false
+
+defaults:
+  - scope:
+      path: "pages"
+    values:
+      layout: "default"

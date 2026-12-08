@@ -30,12 +30,23 @@
     </defs>
   </svg>
 
-  <header>
-    <nav class="baba-row">
-      <a href="{{ '/' | relative_url }}" class="baba-block noun">BRAIN</a>
-      <span class="baba-block operator">IS</span>
-      <a href="{{ '/' | relative_url }}" class="baba-block prop-green">DUMP</a>
-      <a href="{{ '/about' | relative_url }}" class="baba-block prop-yellow">ME</a>
+  <header class="baba-navbar">
+    <a href="{{ '/' | relative_url }}" class="baba-logo" aria-label="Home">
+      <span>JS</span>
+      <span>NC</span>
+    </a>
+
+    <nav class="baba-nav-links">
+      <a href="{{ '/about/' | relative_url }}" class="baba-block prop-yellow">ABOUT ME</a>
+      <a href="{{ '/blogs/' | relative_url }}" class="baba-block prop-green">BLOGS</a>
+      
+      <div class="baba-dropdown">
+        <button type="button" class="baba-block prop-blue baba-dropbtn">CODE</button>
+        <div class="baba-dropdown-menu">
+          <a href="{{ '/code/projects/' | relative_url }}" class="baba-block noun">PROJECTS</a>
+          <a href="{{ '/code/problem-setting/' | relative_url }}" class="baba-block noun">CONTESTS</a>
+        </div>
+      </div>
     </nav>
   </header>
 

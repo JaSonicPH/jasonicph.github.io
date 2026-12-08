@@ -11,4 +11,4 @@ Hi guys! I'm gonna instead move to a Github Page.
 
 **This text is in bold.**
 
-$\frac{n}1 + \frac{n}2 + \frac{n}3 + \cdots + \frac{n}{n} = O(n \log n)$
+Therefore, we have proven that $\frac{n}1 + \frac{n}2 + \frac{n}3 + \cdots + \frac{n}{n} = O(n \log n)$.

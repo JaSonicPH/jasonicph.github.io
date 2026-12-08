@@ -1,0 +1,43 @@
+.baba-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.baba-block {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 1.5rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 3px solid currentColor;
+  border-radius: 4px;
+  transition: transform 0.1s steps(2);
+}
+
+.baba-block:hover {
+  transform: translate(2px, -2px);
+}
+
+/* Centered Full-Width Rule Divider */
+.baba-row.baba-divider {
+  justify-content: center;
+  margin: 2.5rem 0 2rem 0;
+}
+
+.baba-row.baba-divider::before,
+.baba-row.baba-divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 3px dashed var(--border);
+}
+
+.noun        { color: var(--pink); }
+.operator    { color: var(--white); }
+.prop-green  { background: var(--green); color: var(--bg); border-color: var(--green); }
+.prop-yellow { background: var(--yellow); color: var(--bg); border-color: var(--yellow); }
+.prop-blue   { background: var(--blue); color: var(--bg); border-color: var(--blue); }
+.prop-red    { background: var(--red); color: var(--bg); border-color: var(--red); }

@@ -1,0 +1,94 @@
+.baba-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-bottom: 1.25rem;
+  margin-bottom: 2rem;
+  border-bottom: 3px dashed var(--border);
+}
+
+.baba-logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border: 3px solid var(--pink);
+  border-radius: 4px;
+  background-color: var(--bg);
+  color: var(--pink);
+  text-decoration: none;
+  font-size: 1.45rem;
+  font-weight: 400;
+  line-height: 0.85;
+  letter-spacing: 0.06em;
+  transition: transform 0.1s steps(2), background-color 0.1s steps(2), color 0.1s steps(2);
+}
+
+.baba-logo:hover {
+  transform: translate(2px, -2px);
+  background-color: var(--pink);
+  color: var(--bg);
+}
+
+.baba-nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.baba-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.baba-dropbtn {
+  cursor: pointer;
+  line-height: inherit;
+}
+
+.baba-dropdown::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 10px;
+}
+
+.baba-dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  margin-top: 8px;
+  min-width: 230px;
+  background-color: var(--card);
+  border: 3px solid var(--blue);
+  border-radius: 6px;
+  padding: 10px;
+  z-index: 100;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+.baba-dropdown:hover .baba-dropdown-menu,
+.baba-dropdown:focus-within .baba-dropdown-menu {
+  display: flex;
+}
+
+.baba-dropdown-menu .baba-block {
+  width: 100%;
+  text-align: left;
+  background-color: var(--bg);
+}
+
+.baba-dropdown-menu .baba-block:hover {
+  background-color: var(--pink);
+  color: var(--bg);
+  border-color: var(--pink);
+}
