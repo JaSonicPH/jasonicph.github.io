@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Silkscreen:wght@400;700&display=swap');
+
+:root {
+  --bg: #0b0a10;
+  --card: #15131e;
+  --white: #f4f4f6;
+  --muted: #a39eb5;
+  --pink: #d9396a;
+  --green: #83c832;
+  --yellow: #e5a93c;
+  --blue: #4ea8de;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: var(--bg);
+  color: var(--white);
+  font-family: 'Patrick Hand', cursive, sans-serif;
+  font-size: 1.3rem;
+  line-height: 1.65;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+/* 3-frame hand-drawn wobble */
+h1, h2, h3, .baba-block {
+  font-family: 'Silkscreen', cursive;
+  animation: baba-boil 0.65s steps(1) infinite;
+}
+
+@keyframes baba-boil {
+  0%   { filter: url(#baba-wobble-1); }
+  33%  { filter: url(#baba-wobble-2); }
+  66%  { filter: url(#baba-wobble-3); }
+}
+
+/* Rule Blocks */
+.baba-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.baba-block {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 3px solid currentColor;
+  border-radius: 4px;
+  transition: transform 0.1s steps(2);
+}
+
+.baba-block:hover { transform: translate(2px, -2px); }
+
+.noun     { color: var(--pink); }
+.operator { color: var(--white); }
+.prop-green  { background: var(--green); color: var(--bg); border-color: var(--green); }
+.prop-yellow { background: var(--yellow); color: var(--bg); border-color: var(--yellow); }
+.prop-blue   { background: var(--blue); color: var(--bg); border-color: var(--blue); }
+
+/* Post Cards & Links */
+a { color: var(--blue); }
+
+.post-card {
+  background: var(--card);
+  border: 3px solid #2a2638;
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.post-card h2 {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.2rem;
+}
+
+.post-card h2 a {
+  color: var(--yellow);
+  text-decoration: none;
+}
+
+.post-meta {
+  color: var(--muted);
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+code {
+  background: #1f1c2c;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+pre {
+  background: #1f1c2c;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  border: 2px solid #2e2a3f;
+}
