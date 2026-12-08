@@ -1,57 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{{ page.title | default: site.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/baba.css' | relative_url }}" />
+  
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ page.title | default: site.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/baba.css' | relative_url }}" />
 
-  <!-- KaTeX for Competitive Programming Math -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
-    onload="renderMathInElement(document.body, {
-      delimiters: [
-        {left: '$$', right: '$$', display: true},
-        {left: '$', right: '$', display: false},
-        {left: '\\(', right: '\\)', display: false},
-        {left: '\\[', right: '\\]', display: true}
-      ],
-      throwOnError: false
-    });">
-  </script>
-</head>
-<body>
-  <svg style="position:absolute;width:0;height:0" aria-hidden="true">
-    <defs>
-      <filter id="baba-wobble-1"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="1" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
-      <filter id="baba-wobble-2"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
-      <filter id="baba-wobble-3"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
-    </defs>
-  </svg>
+    <!-- KaTeX for Competitive Programming Math -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+      onload="renderMathInElement(document.body, {
+        delimiters: [
+          {left: '$$', right: '$$', display: true},
+          {left: '$', right: '$', display: false},
+          {left: '\\(', right: '\\)', display: false},
+          {left: '\\[', right: '\\]', display: true}
+        ],
+        throwOnError: false
+      });">
+    </script>
+  </head>
 
-  <header class="baba-navbar">
-    <a href="{{ '/' | relative_url }}" class="baba-logo" aria-label="Home">
-      <span>JS</span>
-      <span>NC</span>
-    </a>
+  <body>
+    <svg style="position:absolute;width:0;height:0" aria-hidden="true">
+      <defs>
+        <filter id="baba-wobble-1"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="1" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
+        <filter id="baba-wobble-2"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
+        <filter id="baba-wobble-3"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
+      </defs>
+    </svg>
 
-    <nav class="baba-nav-links">
-      <a href="{{ '/about/' | relative_url }}" class="baba-block prop-yellow">ABOUT ME</a>
-      <a href="{{ '/blogs/' | relative_url }}" class="baba-block prop-green">BLOGS</a>
-      
-      <div class="baba-dropdown">
-        <button type="button" class="baba-block prop-blue baba-dropbtn">CODE</button>
-        <div class="baba-dropdown-menu">
-          <a href="{{ '/code/projects/' | relative_url }}" class="baba-block noun">PROJECTS</a>
-          <a href="{{ '/code/problem-setting/' | relative_url }}" class="baba-block noun">CONTESTS</a>
+    <header class="baba-navbar">
+      <a href="{{ '/' | relative_url }}" class="baba-logo" aria-label="Home">
+        <span>JS</span>
+        <span>NC</span>
+      </a>
+
+      <nav class="baba-nav-links">
+        <a href="{{ '/about/' | relative_url }}" class="baba-block prop-yellow">ABOUT ME</a>
+        <a href="{{ '/blogs/' | relative_url }}" class="baba-block prop-green">BLOGS</a>
+        
+        <div class="baba-dropdown">
+          <button type="button" class="baba-block prop-blue baba-dropbtn">CODE</button>
+          <div class="baba-dropdown-menu">
+            <a href="{{ '/code/projects/' | relative_url }}" class="baba-block noun">PROJECTS</a>
+            <a href="{{ '/code/problem-setting/' | relative_url }}" class="baba-block noun">CONTESTS</a>
+          </div>
         </div>
-      </div>
-    </nav>
-  </header>
+      </nav>
+    </header>
 
-  <main>
-    {{ content }}
-  </main>
-</body>
+    <main>
+      {{ content }}
+    </main>
+  </body>
 </html>

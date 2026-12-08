@@ -3,6 +3,7 @@ layout: post
 title: "I Finally Made a Github Blog Page!"
 date: 2026-12-08
 tag: LIFE
+excerpt: "Hi guys! I'm gonna instead move to a Github Page."
 ---
 
 Hi guys! I'm gonna instead move to a Github Page.
