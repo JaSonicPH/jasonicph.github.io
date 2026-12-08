@@ -5,28 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ page.title | default: site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/baba.css' | relative_url }}" />
+
+  <!-- KaTeX for Competitive Programming Math -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false},
+        {left: '\\(', right: '\\)', display: false},
+        {left: '\\[', right: '\\]', display: true}
+      ],
+      throwOnError: false
+    });">
+  </script>
 </head>
-<body>
-  <!-- Invisible SVG filters for the hand-drawn jitter -->
-  <svg style="position:absolute;width:0;height:0" aria-hidden="true">
-    <defs>
-      <filter id="baba-wobble-1"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="1" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
-      <filter id="baba-wobble-2"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
-      <filter id="baba-wobble-3"><feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter>
-    </defs>
-  </svg>
-
-  <header>
-    <nav class="baba-row">
-      <a href="{{ '/' | relative_url }}" class="baba-block noun">BRAIN</a>
-      <span class="baba-block operator">IS</span>
-      <a href="{{ '/' | relative_url }}" class="baba-block prop-green">DUMP</a>
-      <a href="{{ '/about' | relative_url }}" class="baba-block prop-yellow">ME</a>
-    </nav>
-  </header>
-
-  <main>
-    {{ content }}
-  </main>
-</body>
-</html>
