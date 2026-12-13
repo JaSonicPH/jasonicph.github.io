@@ -2,6 +2,22 @@
 <html lang="en">
   
   <head>
+
+    <!-- Open Graph & Discord Embeds -->
+    <meta property="og:site_name" content="{{ site.title | default: 'JaSonicPH' }}">
+    <meta property="og:title" content="{{ page.title | default: site.title }}">
+    <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 200 }}">
+
+    <!-- Preview Image (falls back to a default banner if a post doesn't specify one) -->
+    {% assign embed_image = page.image | default: '/assets/images/default-embed-banner.png' %}
+    <meta property="og:image" content="{{ embed_image | absolute_url }}">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Discord Left-Border Accent Color (Baba Pink) -->
+    <meta name="theme-color" content="#e23e57">
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{{ page.title | default: site.title }}</title>
