@@ -4,6 +4,9 @@ url: "https://jasonicph.github.io"
 permalink: /:year/:month/:day/:title/
 show_drafts: false
 
+timezone: Asia/Manila
+future: true
+
 defaults:
   - scope:
       path: "pages"
