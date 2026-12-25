@@ -1,7 +1,8 @@
 title: "jared is blogging"
 description: "random ideas"
 url: "https://jasonicph.github.io"
-permalink: /:year/:month/:day/:title/
+image: "/assets/images/default-embed.png"
+permalink: /:year/:title/
 show_drafts: false
 
 timezone: Asia/Manila
@@ -12,6 +13,11 @@ defaults:
       path: "pages"
     values:
       layout: "default"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
 
 markdown: kramdown
 kramdown:

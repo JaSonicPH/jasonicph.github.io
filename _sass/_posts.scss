@@ -68,3 +68,10 @@ main img {
 /* Optional Kramdown size helpers */
 img.img-sm { max-width: 240px; }
 img.img-md { max-width: 420px; }
+
+/* Block quote formatting */
+.post-body blockquote {
+  border-left: 5px var(--red) solid;
+  padding-left: 16px;
+  margin: 0px;
+}
